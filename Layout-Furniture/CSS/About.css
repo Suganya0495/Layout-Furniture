@@ -1,0 +1,96 @@
+body{
+    font-size: 25px;
+    font-family: 'Roboto', sans-serif;
+}
+.search-box {
+      background-color: #d49775;
+      border-radius: 20px;
+      padding: 0.2rem 0.8rem;
+    }
+
+    .search-box input {
+      background: transparent;
+      border: none;
+      color: white;
+      outline: none;
+      width: 150px;
+    }
+
+    .search-box input::placeholder {
+      color: #5a3e2d;
+    }
+
+    .navbar-nav .nav-link.active {
+      color: #d49775 !important;
+    }
+
+    .navbar-brand img {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+
+    .icon-btn {
+      font-size: 1.3rem;
+      margin-left: 15px;
+      color: black;
+    }
+
+    @media (max-width: 768px) {
+      .search-box input {
+        width: 100px;
+      }
+    }
+
+
+.logo {
+      width: 40px;
+      height: 40px;
+      object-fit: contain;
+    }
+    .company-name {
+      font-weight: 700;
+      font-size: 1.5rem;
+    }
+    .company-details {
+      font-size: 0.95rem;
+      color: #555;
+    }
+     .store-badge {
+      height: 40px;
+      border: 2px solid #ccc;
+      border-radius: 50px;
+      
+      display: flex;
+      align-items: center;
+      padding: 5px 15px;
+      margin-left: 10px;
+      text-decoration: none;
+      color: black;
+      font-size: 14px;
+    }
+
+    .store-badge img {
+      height: 24px;
+      margin-right: 10px;
+    }
+
+    .download-text {
+      font-size: 18px;
+      margin-bottom: 10px;
+    }
+
+    .badge-wrapper {
+      display: flex;
+      align-items: center;
+    }
+    .shadow-card{
+      border:1px solid transparent;
+      
+      border-radius: 15px;
+    }
+    .shadow-card1{
+      border: 15px solid rgb(227, 87, 87);
+      background-color: rgb(230, 160, 81);
+    }
